@@ -11,6 +11,8 @@
 
 # 4x4 Systolic Array TPU: RTL to GDSII Implementation
 
+> **About this fork.** The TPU design, layout and documentation are by [VLSI-Shubh](https://github.com/VLSI-Shubh/Tensor-Processing-Unit-TPU). This fork adds an optional radix-4 Booth multiplier in each MAC cell and an area comparison, developed with AI assistance (Claude). See [compare/README.md](compare/README.md).
+
 
 <p align="center">
   <img src="asset/gds_layout.png" alt="GDS Layout" width="700">

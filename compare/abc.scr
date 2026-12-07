@@ -1,0 +1,11 @@
+strash
+ifraig
+scorr
+dc2
+dch -f
+map -B 0.9 -D 10000
+topo
+buffer -c
+upsize -D 10000
+dnsize -D 10000
+stime -p

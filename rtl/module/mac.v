@@ -13,7 +13,13 @@ module mac (
     output reg signed [15:0] acc
 );
 
-    wire signed [15:0] product = a * b;
+    // Define USE_BOOTH to replace the inferred multiplier with booth_mult8
+    wire signed [15:0] product;
+`ifdef USE_BOOTH
+    booth_mult8 u_mult (.a(a), .b(b), .p(product));
+`else
+    assign product = a * b;
+`endif
     wire signed [16:0] sum = acc + product;
 
     // 17-bit sum overflows 16 bits when its top two bits differ
